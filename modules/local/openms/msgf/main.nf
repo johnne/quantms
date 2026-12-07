@@ -1,6 +1,6 @@
 process MSGF {
     tag "$meta.mzml_id"
-    label 'process_medium'
+    label 'process_low'
     label 'openms'
 
     container "${ workflow.containerEngine == 'singularity' && !task.ext.singularity_pull_docker_container ?
